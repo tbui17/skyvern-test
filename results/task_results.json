@@ -1,0 +1,58 @@
+{
+  "metadata": {
+    "timestamp": "2025-12-24T22:02:57.453Z",
+    "skyvernVersion": "1.0.6",
+    "deepseekModel": "deepseek-chat",
+    "totalTasks": 3
+  },
+  "results": [
+    {
+      "id": "task_1766613775416_0",
+      "name": "Hacker News Scraper",
+      "prompt": "Get the top 5 stories from Hacker News homepage. Return as JSON with title, points, and comments.",
+      "url": "https://news.ycombinator.com",
+      "status": "failed",
+      "timestamp": "2025-12-24T22:02:55.416Z",
+      "duration": 18,
+      "error": {
+        "type": "Error",
+        "message": "Status code: 405\nBody: \"405: Method Not Allowed\"",
+        "details": "Error: Status code: 405\nBody: \"405: Method Not Allowed\"\n    at new SkyvernError (C:\\Users\\PCS\\Documents\\repos\\skyvern-test\\node_modules\\@skyvern\\client\\dist\\esm\\errors\\SkyvernError.mjs:5:9)\n    at <anonymous> (C:\\Users\\PCS\\Documents\\repos\\skyvern-test\\node_modules\\@skyvern\\client\\dist\\esm\\Client.mjs:83:42)\n    at fulfilled (C:\\Users\\PCS\\Documents\\repos\\skyvern-test\\node_modules\\@skyvern\\client\\dist\\esm\\Client.mjs:5:58)\n    at processTicksAndRejections (native:7:39)"
+      }
+    },
+    {
+      "id": "task_1766613776438_1",
+      "name": "GitHub Trending",
+      "prompt": "Get the top 3 trending repositories on GitHub today. Return name, description, and stars.",
+      "url": "https://github.com/trending",
+      "status": "failed",
+      "timestamp": "2025-12-24T22:02:56.438Z",
+      "duration": 2,
+      "error": {
+        "type": "Error",
+        "message": "Status code: 405\nBody: \"405: Method Not Allowed\"",
+        "details": "Error: Status code: 405\nBody: \"405: Method Not Allowed\"\n    at new SkyvernError (C:\\Users\\PCS\\Documents\\repos\\skyvern-test\\node_modules\\@skyvern\\client\\dist\\esm\\errors\\SkyvernError.mjs:5:9)\n    at <anonymous> (C:\\Users\\PCS\\Documents\\repos\\skyvern-test\\node_modules\\@skyvern\\client\\dist\\esm\\Client.mjs:83:42)\n    at fulfilled (C:\\Users\\PCS\\Documents\\repos\\skyvern-test\\node_modules\\@skyvern\\client\\dist\\esm\\Client.mjs:5:58)\n    at processTicksAndRejections (native:7:39)"
+      }
+    },
+    {
+      "id": "task_1766613777450_2",
+      "name": "Weather Check",
+      "prompt": "Get current temperature and weather condition for New York City.",
+      "url": "https://weather.com",
+      "status": "failed",
+      "timestamp": "2025-12-24T22:02:57.450Z",
+      "duration": 3,
+      "error": {
+        "type": "Error",
+        "message": "Status code: 405\nBody: \"405: Method Not Allowed\"",
+        "details": "Error: Status code: 405\nBody: \"405: Method Not Allowed\"\n    at new SkyvernError (C:\\Users\\PCS\\Documents\\repos\\skyvern-test\\node_modules\\@skyvern\\client\\dist\\esm\\errors\\SkyvernError.mjs:5:9)\n    at <anonymous> (C:\\Users\\PCS\\Documents\\repos\\skyvern-test\\node_modules\\@skyvern\\client\\dist\\esm\\Client.mjs:83:42)\n    at fulfilled (C:\\Users\\PCS\\Documents\\repos\\skyvern-test\\node_modules\\@skyvern\\client\\dist\\esm\\Client.mjs:5:58)\n    at processTicksAndRejections (native:7:39)"
+      }
+    }
+  ],
+  "summary": {
+    "totalTasks": 3,
+    "completed": 0,
+    "failed": 3,
+    "totalDuration": 23
+  }
+}

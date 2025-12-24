@@ -3,7 +3,9 @@
   "module": "index.ts",
   "type": "module",
   "scripts": {
-    "dev": "bun run index.ts"
+    "dev": "bun run index.ts",
+    "verify": "node verify_setup.js",
+    "test": "bun run index.ts"
   },
   "devDependencies": {
     "@types/bun": "latest",
